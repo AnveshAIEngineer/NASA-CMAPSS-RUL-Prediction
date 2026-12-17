@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large model files
+*.h5
+*.hdf5
+
+# Temporary files
+*.tmp
+*.log
+
+# Local data
+data/
+dataset/
+
+# NASA C-MAPSS Dataset
+/NASA Turbofan Engine Degradation Dataset (C-MAPSS)/

@@ -1,0 +1,15 @@
+{
+    "Project": "NASA C-MAPSS Remaining Useful Life Prediction",
+    "Task": "Predict Remaining Useful Life (RUL) of turbofan engines",
+    "Model": "LSTM",
+    "Window_Size": 70,
+    "Features": 16,
+    "Test_Engines": 707,
+    "Test_MAE": 22.858856,
+    "Test_RMSE": 34.174461,
+    "Test_R2": 0.552255,
+    "Best_Near_Failure_MAE": 5.87181,
+    "Near_Failure_Range": "0-25 RUL cycles",
+    "Worst_RUL_Range": "150-200 RUL cycles",
+    "Worst_Range_MAE": 47.089023
+}
